@@ -9,3 +9,7 @@ out
 .vercel
 .firebase
 firebase-debug.log
+
+# private material that is not a credential (client data, documents, notes); credentials live in caspian-secrets
+# (his rule, 2026-12-20, caspian-kb system/essentials.md)
+private/
